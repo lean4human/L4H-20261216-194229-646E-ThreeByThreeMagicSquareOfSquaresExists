@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-194229-646E-ThreeByThreeMagicSquareOfSquaresExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b839daa124049fa7bf4d3c3b59b1f27cc7242fefdd4579bf83a41428ec476c0e",
+      "source": {
+        "revision": "9cddf4fb626ac8603cae9b2a5fef2c2fd8293e43",
+        "path": "README.md",
+        "sha256": "0415d8ba9d68c239856be072eccb0a85d0b1ebb4d8a24a06e1dbb8e5607ae6ff",
+        "authors": [
+          "Martin Gardner"
+        ],
+        "locator": "Quantum, January–February 1996, printed page 25, the question attributed to Martin LaBar and Gardner’s prize offer. Also recorded by Andrew Bremner on page 289, Section 0, of On squares of squares.",
+        "prior_credit": "Martin Gardner publicized the problem and offered the prize. Gardner attributes the question to Martin LaBar’s Problem 270 from 1984. Andrew Bremner records the form with nine distinct entries. Lee Sallows gave an example with seven of the eight line sums equal."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a $3\\times 3$ array $A=(a_{ij})$ of nine pairwise distinct positive integer squares with a common sum $s$ on all three rows, all three columns, and both diagonals?\n\n$$\n\\begin{aligned}\n\\sum_{j=0}^{2} a_{ij} &= s && (i=0,1,2),\\\\\n\\sum_{i=0}^{2} a_{ij} &= s && (j=0,1,2),\\\\\na_{00}+a_{11}+a_{22} &= s,\\\\\na_{02}+a_{11}+a_{20} &= s.\n\\end{aligned}\n$$",
+          "title": "The three-by-three magic square of squares problem",
+          "value": "The formal statement fixes pairwise distinctness and all eight line sums so that either a construction or an impossibility proof answers the original existence question."
+        },
+        "zh": {
+          "statement": "是否存在一个 $3\\times 3$ 方阵 $A=(a_{ij})$，其九个元素都是两两不同的正整数平方，且三行、三列和两条对角线的和都等于同一个 $s$？\n\n$$\n\\begin{aligned}\n\\sum_{j=0}^{2} a_{ij} &= s && (i=0,1,2),\\\\\n\\sum_{i=0}^{2} a_{ij} &= s && (j=0,1,2),\\\\\na_{00}+a_{11}+a_{22} &= s,\\\\\na_{02}+a_{11}+a_{20} &= s.\n\\end{aligned}\n$$",
+          "title": "三阶平方幻方问题",
+          "value": "形式化陈述明确要求九个平方数两两不同，且八条线等和。给出构造或证明不存在都能回答原来的存在性问题。"
+        }
+      }
+    }
+  }
 }
